@@ -16,3 +16,7 @@
 local.properties
 .env
 debug.keystore
+
+# Browser QA and local dependencies
+node_modules/
+qa-output/

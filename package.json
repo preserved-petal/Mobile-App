@@ -1,0 +1,9 @@
+{
+  "name": "formatiqs-mobile-replica",
+  "private": true,
+  "scripts": {
+    "preview": "python3 -m http.server 4173 --directory web --bind 127.0.0.1",
+    "test:web": "node tests/web-smoke.cjs"
+  },
+  "devDependencies": { "playwright": "1.62.1" }
+}
