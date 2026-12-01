@@ -1,6 +1,8 @@
 # FormatiQs — Android app and matching web replica
 
-A local reproduction of [FormatiQs](https://www.formatiqs.in/), integrated into the existing Android application. The app uses the same bundled HTML, original stylesheet, Manrope fonts, logos, photographs and responsive layouts as the browser version. It does not require the live website to display the captured content.
+Live website: https://preserved-petal.github.io/Mobile-App/
+
+A reproduction of [FormatiQs](https://www.formatiqs.in/), integrated into the existing Android application. The app uses the same bundled HTML, original stylesheet, Manrope fonts, logos, photographs and responsive layouts as the browser version. It does not require the live website to display the captured content.
 
 ## Included experience
 
@@ -65,4 +67,4 @@ Cookie choices and theme are saved locally. No analytics or marketing trackers a
 - `app/src/test/java/com/example/FormatiqsActivityTest.kt`: native navigation/contact boundary checks.
 - `.github/workflows/blank.yml`: Android build/test and web verification jobs.
 
-The repository stays private. No GitHub Pages site, production domain, app-store release or public repository setting is changed by this work.
+The repository is public at the owner’s request. `.github/workflows/pages.yml` checks and publishes `web/` to GitHub Pages at https://preserved-petal.github.io/Mobile-App/. The original FormatiQs domain and app-store release configuration are unchanged.
