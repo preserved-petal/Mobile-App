@@ -1,6 +1,6 @@
 {
-  "name": "Preserved Petal",
-  "description": "Artisan flower preservation studio app with Gemini AI botanical concierge chatbot, bridal bouquet resin art, custom keepsakes, flower care guides, and commission orders.",
+  "name": "FormatiQs",
+  "description": "FormatiQs Business Optimization Mechanics — a bundled Android and browser experience matching formatiqs.in.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }

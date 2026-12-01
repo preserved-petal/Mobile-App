@@ -1,0 +1,33 @@
+{
+  "reference": "https://www.formatiqs.in/",
+  "capturedAt": "2026-12-01T13:07:31.350Z",
+  "assets": {
+    "https://www.formatiqs.in/_next/static/media/a343f882a40d2cc9-s.p.71e1367e.woff2": "assets/192e8a60ce0dea6b.woff2",
+    "https://www.formatiqs.in/_next/static/chunks/910ad586b3b9f44d.css": "assets/d4174720fd5fad50.css",
+    "https://www.formatiqs.in/_next/image?url=%2Flogo%2Flogo.png&w=256&q=75": "assets/38e9bd94257738ca.png",
+    "https://www.formatiqs.in/_next/image?url=%2Flogo%2Flogo-white.png&w=256&q=75": "assets/750f09d31888d1ec.png",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1497366216548-37526070297c%3Fauto%3Dformat%26fit%3Dcrop%26w%3D800%26q%3D80&w=640&q=75": "assets/09a6bb2744b13772.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1542744173-8e7e53415bb0%3Fauto%3Dformat%26fit%3Dcrop%26w%3D600%26q%3D75&w=640&q=75": "assets/5ca6e16ed8d08e87.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1460925895917-afdab827c52f%3Fauto%3Dformat%26fit%3Dcrop%26w%3D600%26q%3D75&w=640&q=75": "assets/461c18051a13d4c0.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1553028826-f4804a6dba3b%3Fauto%3Dformat%26fit%3Dcrop%26w%3D600%26q%3D75&w=640&q=75": "assets/33cf0df86b47950a.jpg",
+    "https://www.formatiqs.in/_next/static/media/a342834df7752944-s.bb140f9f.woff2": "assets/2114c913a55e7d14.woff2",
+    "https://www.formatiqs.in/_next/static/media/d3fe2f289711ac3f-s.50575af1.woff2": "assets/93b25cbe258dc24f.woff2",
+    "https://www.formatiqs.in/_next/static/media/58c4895d0a0ef7cc-s.78d1a7ae.woff2": "assets/ce4df3688e00b5d6.woff2",
+    "https://www.formatiqs.in/_next/static/media/bfc7db5c00d21bc5-s.247c8473.woff2": "assets/a17e927de7f60242.woff2",
+    "https://www.formatiqs.in/_next/static/media/6ab0db14f70d8ed6-s.18d7c7dc.woff2": "assets/502805e4caa2b19a.woff2",
+    "https://www.formatiqs.in/_next/image?url=%2Flogo%2Flogo-white.png&w=128&q=75": "assets/5dd07e656e5d8f47.png",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1522071820081-009f0129c71c%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1920%26q%3D80&w=1920&q=75": "assets/bf94d52c021f842e.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1497366754035-f200968a6e72%3Fauto%3Dformat%26fit%3Dcrop%26w%3D800%26q%3D80&w=750&q=75": "assets/503fe0e9afe78e9b.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1542744173-8e7e53415bb0%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1920%26q%3D80&w=640&q=75": "assets/186e8fa899ab0880.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1504917595217-d4dc5ebe6122%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1920%26q%3D80&w=640&q=75": "assets/af9696155af717e8.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1677442135703-1787eea5ce01%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1920%26q%3D80&w=640&q=75": "assets/7c1e54d7b319fd33.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1553028826-f4804a6dba3b%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1920%26q%3D80&w=640&q=75": "assets/3080a8c997111379.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1522071820081-009f0129c71c%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1920%26q%3D80&w=640&q=75": "assets/0f6bc65dd61842ff.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1486406146926-c627a92ad1ab%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1920%26q%3D80&w=640&q=75": "assets/86b488190cde53b5.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1497366216548-37526070297c%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1920%26q%3D80&w=640&q=75": "assets/c79e7104f22531a1.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1460925895917-afdab827c52f%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1920%26q%3D80&w=640&q=75": "assets/c5bf20a50a0184e5.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1494412574643-ff11b0a5c1c3%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1920%26q%3D80&w=640&q=75": "assets/69a738c60734b84c.jpg",
+    "https://www.formatiqs.in/_next/image?url=https%3A%2F%2Fimages.unsplash.com%2Fphoto-1497366754035-f200968a6e72%3Fauto%3Dformat%26fit%3Dcrop%26w%3D1920%26q%3D80&w=1920&q=75": "assets/6eeafa0246797e07.jpg"
+  },
+  "failures": []
+}
