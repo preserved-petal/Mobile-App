@@ -37,7 +37,7 @@ Device-file access and mixed-content loading are disabled. No JavaScript-to-nati
 
 The existing application ID is retained for continuity. The visible app name and launcher branding are FormatiQs. The previous Preserved Petal Compose implementation remains in `LegacyPetalApp.kt` and the original supporting modules; it is not the launch experience. The FormatiQs interface does not invoke the old AI features.
 
-GitHub Actions installs JDK 21, Gradle 9.3.1 and the declared Android SDK, builds a **debug APK**, and runs unit/Robolectric checks. Download `formatiqs-android-debug` from a successful workflow run. Local Android builds need the equivalent SDK/JDK/Gradle setup and a debug keystore at the existing configured path. Release signing remains the repository's existing owner-supplied configuration; no signing secrets are committed.
+GitHub Actions installs JDK 21, Gradle 9.3.1 and the declared Android SDK, builds a **debug APK**, and runs unit/Robolectric checks. Download `formatiqs-android-debug` from a successful workflow run. Local Android builds need the equivalent SDK/JDK/Gradle setup and a debug keystore at the existing configured path. Robolectric dependencies use the Google-hosted Maven Central mirror to avoid the observed Maven Central HTTP 429 on its large native runtime. Other dependency repositories remain unchanged. Release signing remains the repository's existing owner-supplied configuration; no signing secrets are committed.
 
 ## Form handling
 
